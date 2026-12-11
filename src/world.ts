@@ -91,7 +91,7 @@ export class World {
 
   constructor() {
     this.monument = {
-      tierProgress: [0.38, 0, 0, 0],
+      tierProgress: [0.16, 0, 0, 0],
       phaseFlip: false,
       photonBoost: 0,
       epochPhase: 0.15,
@@ -365,11 +365,11 @@ export class World {
       if (this.monument.epochPhase > 1.25) this.monument.epochPhase = 0.08;
     }
 
-    // Gentle passive construction progression + worker-driven bursts
+    // Gentle passive construction progression + worker-driven bursts (~15s/tier at 1x)
     const active = this.getActiveTierIndex();
     if (active >= 0) {
       const prev = this.monument.tierProgress[active]!;
-      const next = Math.min(1, prev + simDt * 0.022);
+      const next = Math.min(1, prev + simDt * 0.052);
       this.monument.tierProgress[active] = next;
       if (prev < 1 && next >= 1) {
         this.onTierCompleted(active);

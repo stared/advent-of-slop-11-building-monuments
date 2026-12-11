@@ -17,9 +17,9 @@ A strict real pixel-art side-view parallax construction scene raising a four-tie
 
 - **Click monument / `+ BUILD` / `Space`**: boost active construction with chisel sparks, or click any completed tier to trigger its interactive mechanism (wave ripple, quantum phase flip, fresh training epoch, or sauna steam & balfolk spin).
 - **Drag horizontally / `←` `→`**: pan across the 7 parallax layers.
+- **`1×` / `3×`**: toggle construction speed.
 - **`DAY` / `DUSK` / `NIGHT` / `DAWN` (`T`)**: swap the entire 48-color palette LUT.
-- **`1`–`4` or bottom tier chips**: inspect each tier.
-- **`FINISH` (`C`) / `REBUILD` (`R`)**: jump to the completed monument or rebuild from the foundation.
+- **`REBUILD` (`R`)**: rebuild from the foundation.
 
 ### Real pixel-art craft
 
